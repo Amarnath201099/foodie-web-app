@@ -1,0 +1,76 @@
+.slider-card {
+  border-radius: 20px;
+  background-color: #e5f6df;
+  width: 300px;
+}
+
+.silder-img {
+  width: 300px;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.slider-card-tag,
+.details-tag {
+  background-color: #ffffff;
+  padding: 10px 20px;
+  width: fit-content;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.reviewer-details p {
+  font-size: 18px;
+  text-align: start;
+  margin: 0px;
+}
+
+.reviwer-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+}
+
+@media screen and (min-width: 768px) {
+  .slider-card {
+    height: 400px;
+    width: auto;
+  }
+
+  .silder-img {
+    height: 100%;
+    width: 300px;
+    border-radius: 0px 20px 20px 0px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .slider-card,
+  .silder-content {
+    height: 600px;
+  }
+
+  .silder-img {
+    width: 600px;
+  }
+}
+
+.silder-content {
+  font-family: "Inter", sans-serif;
+  padding: 30px;
+}
+
+.dish-title {
+  font-size: 80px;
+  text-align: start;
+  font-weight: 700;
+}
+
+.dish-description {
+  font-size: 25px;
+  text-align: start;
+}
